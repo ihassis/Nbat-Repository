@@ -44,6 +44,10 @@ export class NavbarComponent implements OnInit {
 
   login = () => this.authService.login();
 
+  signUp() : void {
+    this.authService.signUp();
+  }
+
   logout = () => this.authService.logout();
 
   currentMenuItems: MenuItem[] | undefined = [];
@@ -92,7 +96,7 @@ export class NavbarComponent implements OnInit {
         {
           label: "Sign up",
           styleClass: "font-bold",
-          command: this.login
+          command: () => this.signUp()
         },
         {
           label: "Log in",

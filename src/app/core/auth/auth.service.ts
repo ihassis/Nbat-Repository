@@ -38,6 +38,9 @@ export class AuthService {
   login(): void {
     location.href = `${location.origin}${this.location.prepareExternalUrl("oauth2/authorization/okta")}`;
   }
+  signUp(): void {
+  location.href = `${location.origin}${this.location.prepareExternalUrl("oauth2/authorization/okta?screen_hint=signup")}`;
+}
 
   logout(): void {
     this.http.post(`${environment.API_URL}/auth/logout`, {})

@@ -40,17 +40,19 @@ export class LocationMapComponent {
 
   options = {
     layers: [
-      tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 18, attribution: "..."}),
+      tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", 
+        {maxZoom: 18, 
+        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}),
     ],
-    zoom: 5,
-    center: latLng(46.87996, -121.726909)
+    zoom: 6,
+    center: latLng(31.7917, -7.0926)
   }
 
   layersControl = {
     baseLayers: {
       "Open Street Map": tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 18,
-        attribution: "..."
+        attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       }),
     },
     overlays: {
